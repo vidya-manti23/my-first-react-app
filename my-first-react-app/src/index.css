@@ -1,0 +1,55 @@
+
+
+* {
+  box-sizing : border-box;
+  margin:0;
+  padding:0;
+}
+body{
+  padding: 40px;
+  background-color: #151515;
+  font-family:"Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+h2{
+  color: #f3f3f3;
+  text-align: center;
+  font-size:48px;
+}
+
+.card-container{  //This is the wrapper around all your cards.
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 1042px;
+  margin: 0 auto;
+}
+
+.card{ //This is each individual card inside the container
+  position:relative;
+  border: 1px solid #4b5362;
+  padding: 10px;
+  margin: 5px;
+  background-color: #31363f;
+  border-radius: 5px;
+  color: #fff;
+}
+
+.card button { //This is any <button> inside a .card.
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.button{
+  border: none;
+  font-size: 30px;
+  width: 100px;
+  background-color: transparent;
+  text-align: center;
+  cursor: pointer;
+}
