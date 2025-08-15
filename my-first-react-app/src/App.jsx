@@ -7,7 +7,7 @@ const Card=({title}) => {
 
     useEffect(()=>{
         console.log(`${title} has been liked: ${hasliked}`);
-    },[hasliked]);
+    },[hasliked, title]);
 
     return (
         <div className="card"
